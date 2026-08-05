@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vishal Writes | Web Development Blog</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html">Vishal Writes</a>
+      <nav aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="#blog">Blog</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-image" aria-hidden="true"></div>
+        <div class="hero-content">
+          <p class="eyebrow">Web Development Blog</p>
+          <h1>Readable notes on building better websites.</h1>
+          <p>
+            Practical articles about layout, JavaScript, responsive design, and
+            the small decisions that make web projects feel finished.
+          </p>
+        </div>
+      </section>
+
+      <section class="section" id="blog">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Latest Posts</p>
+            <h2>Browse the blog</h2>
+          </div>
+          <label class="search-box">
+            <span>Search by title</span>
+            <input id="searchInput" type="search" placeholder="Search posts..." />
+          </label>
+        </div>
+
+        <div class="post-grid" id="postGrid">
+          <article class="post-card" data-title="responsive layouts that actually hold up">
+            <img src="assets/blog-hero.png" alt="Modern web development desk" />
+            <div>
+              <p class="meta">August 5, 2026</p>
+              <h3>Responsive Layouts That Actually Hold Up</h3>
+              <p>Learn how grid, flexible spacing, and clear constraints make pages work on every screen.</p>
+              <a href="post-responsive-layouts.html">Read More</a>
+            </div>
+          </article>
+
+          <article class="post-card" data-title="javascript interactions users can trust">
+            <img src="assets/blog-hero.png" alt="Laptop with web interface panels" />
+            <div>
+              <p class="meta">August 5, 2026</p>
+              <h3>JavaScript Interactions Users Can Trust</h3>
+              <p>Build small DOM features that give feedback, save preferences, and reduce confusion.</p>
+              <a href="post-javascript-interactions.html">Read More</a>
+            </div>
+          </article>
+
+          <article class="post-card" data-title="portfolio polish before you publish">
+            <img src="assets/blog-hero.png" alt="Editorial web publishing workspace" />
+            <div>
+              <p class="meta">August 5, 2026</p>
+              <h3>Portfolio Polish Before You Publish</h3>
+              <p>A checklist for typography, cards, contact sections, and deployment-ready project structure.</p>
+              <a href="post-portfolio-polish.html">Read More</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section contact" id="contact">
+        <p class="eyebrow">Contact</p>
+        <h2>Have a web topic to explore?</h2>
+        <a class="button" href="mailto:vishal@example.com">Email Vishal</a>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 Vishal Writes. Built for Task 4.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
